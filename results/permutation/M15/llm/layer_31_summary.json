@@ -1,0 +1,12 @@
+{
+  "participant": "M15",
+  "model": "llm",
+  "peak_layer": 31,
+  "n_perm": 1000,
+  "q": 0.05,
+  "seed": 12345,
+  "n_voxels": 5315,
+  "mean_real_r": 0.199126198887825,
+  "n_significant": 3037,
+  "proportion_significant": 0.5714016933207903
+}

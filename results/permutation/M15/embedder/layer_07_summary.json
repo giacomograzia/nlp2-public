@@ -1,0 +1,12 @@
+{
+  "participant": "M15",
+  "model": "embedder",
+  "peak_layer": 7,
+  "n_perm": 1000,
+  "q": 0.05,
+  "seed": 12345,
+  "n_voxels": 5315,
+  "mean_real_r": 0.19999882578849792,
+  "n_significant": 3422,
+  "proportion_significant": 0.6438381937911571
+}

@@ -1,0 +1,42 @@
+# Central configuration file: model IDs, data paths, PCA variance threshold, ridge regression parameters, permutation count, and train/test split seed.
+
+models:
+  decoder_llm:
+    hf_id: "mistralai/Mistral-7B-v0.1"
+    pooling: "last_token"
+  text_embedder:
+    hf_id: "intfloat/e5-mistral-7b-instruct"
+    pooling: "native"
+
+data:
+  raw_dir: "data/raw"
+  fmri_dir: "data/fmri"
+  stimuli_path: "data/stimuli/passages.txt"
+  n_participants: 16
+  n_passages: 168
+
+model_architecture:
+  n_layers: 32
+  hidden_size: 4096
+
+pca:
+  variance_threshold: 0.95
+
+split:
+  seed: 42
+  test_size: 0.2
+
+vem:
+  alphas: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0]
+
+reliability:
+  n_permutations: 1000
+  fdr_alpha: 0.05
+
+results:
+  embeddings_dir: "results/embeddings"
+  pca_dir: "results/pca"
+  vem_dir: "results/vem"
+  reliability_dir: "results/reliability"
+  plots_dir: "results/plots"
+  split_path: "results/trainTestSplit.npz"

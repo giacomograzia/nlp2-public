@@ -1,0 +1,22 @@
+{
+  "M02": {
+    "llm": 36,
+    "embedder": 31
+  },
+  "M04": {
+    "llm": 31,
+    "embedder": 8
+  },
+  "M07": {
+    "llm": 31,
+    "embedder": 10
+  },
+  "M15": {
+    "llm": 31,
+    "embedder": 7
+  },
+  "P01": {
+    "llm": 31,
+    "embedder": 36
+  }
+}

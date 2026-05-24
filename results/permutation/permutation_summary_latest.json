@@ -1,0 +1,122 @@
+[
+  {
+    "participant": "M02",
+    "model": "llm",
+    "peak_layer": 36,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 4930,
+    "mean_real_r": 0.2223833054304123,
+    "n_significant": 3300,
+    "proportion_significant": 0.6693711967545639
+  },
+  {
+    "participant": "M02",
+    "model": "embedder",
+    "peak_layer": 31,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 4930,
+    "mean_real_r": 0.2358754426240921,
+    "n_significant": 3458,
+    "proportion_significant": 0.701419878296146
+  },
+  {
+    "participant": "M04",
+    "model": "llm",
+    "peak_layer": 31,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5906,
+    "mean_real_r": 0.15223175287246704,
+    "n_significant": 3019,
+    "proportion_significant": 0.5111750761937013
+  },
+  {
+    "participant": "M04",
+    "model": "embedder",
+    "peak_layer": 8,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5906,
+    "mean_real_r": 0.18665483593940735,
+    "n_significant": 3716,
+    "proportion_significant": 0.629190653572638
+  },
+  {
+    "participant": "M07",
+    "model": "llm",
+    "peak_layer": 31,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5629,
+    "mean_real_r": 0.16746103763580322,
+    "n_significant": 3069,
+    "proportion_significant": 0.5452122934801918
+  },
+  {
+    "participant": "M07",
+    "model": "embedder",
+    "peak_layer": 10,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5629,
+    "mean_real_r": 0.19739344716072083,
+    "n_significant": 3617,
+    "proportion_significant": 0.6425652869070883
+  },
+  {
+    "participant": "M15",
+    "model": "llm",
+    "peak_layer": 31,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5315,
+    "mean_real_r": 0.199126198887825,
+    "n_significant": 3037,
+    "proportion_significant": 0.5714016933207903
+  },
+  {
+    "participant": "M15",
+    "model": "embedder",
+    "peak_layer": 7,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5315,
+    "mean_real_r": 0.19999882578849792,
+    "n_significant": 3422,
+    "proportion_significant": 0.6438381937911571
+  },
+  {
+    "participant": "P01",
+    "model": "llm",
+    "peak_layer": 31,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5265,
+    "mean_real_r": 0.28349632024765015,
+    "n_significant": 4298,
+    "proportion_significant": 0.8163342830009497
+  },
+  {
+    "participant": "P01",
+    "model": "embedder",
+    "peak_layer": 36,
+    "n_perm": 1000,
+    "q": 0.05,
+    "seed": 12345,
+    "n_voxels": 5265,
+    "mean_real_r": 0.33232975006103516,
+    "n_significant": 4679,
+    "proportion_significant": 0.888698955365622
+  }
+]

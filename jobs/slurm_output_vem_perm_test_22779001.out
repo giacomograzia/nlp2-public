@@ -1,0 +1,25 @@
+======================================================================
+Participant: M02
+Model:       llm
+Peak layer:  36
+N perm:      10
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+  Real r:           (4930,)
+  Permutation 1/10
+  Permutation 2/10
+  Permutation 3/10
+  Permutation 4/10
+  Permutation 5/10
+  Permutation 6/10
+  Permutation 7/10
+  Permutation 8/10
+  Permutation 9/10
+  Permutation 10/10
+  Mean real r:              0.22238
+  Significant voxels:       0/4930
+  Proportion significant:   0.00000
+
+Done.
+Summary saved to: /home/scur0416/brainPredicitivitySentenceEmbeddings/results/permutation/permutation_summary_latest.json

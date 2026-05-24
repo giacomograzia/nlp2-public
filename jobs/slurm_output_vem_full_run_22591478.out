@@ -1,0 +1,5043 @@
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       01
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45879
+  Mean test r:             0.16458
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       02
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55644
+  Mean test r:             0.16395
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       03
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56278
+  Mean test r:             0.18508
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       04
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58417
+  Mean test r:             0.19736
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       05
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56563
+  Mean test r:             0.18439
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       06
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58039
+  Mean test r:             0.18092
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       07
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64688
+  Mean test r:             0.16113
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       08
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67435
+  Mean test r:             0.16055
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       09
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.69101
+  Mean test r:             0.18198
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       10
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68478
+  Mean test r:             0.19126
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       11
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66893
+  Mean test r:             0.19645
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       12
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67043
+  Mean test r:             0.19587
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       13
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68666
+  Mean test r:             0.19028
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       14
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67682
+  Mean test r:             0.19094
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       15
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68279
+  Mean test r:             0.19180
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       16
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.69478
+  Mean test r:             0.20229
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       17
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.69915
+  Mean test r:             0.19106
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       18
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68440
+  Mean test r:             0.18638
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       19
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68695
+  Mean test r:             0.18735
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       20
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68226
+  Mean test r:             0.17483
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       21
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67519
+  Mean test r:             0.16573
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       22
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67419
+  Mean test r:             0.16410
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       23
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64827
+  Mean test r:             0.16301
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       24
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64614
+  Mean test r:             0.16779
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       25
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64241
+  Mean test r:             0.17851
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       26
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63209
+  Mean test r:             0.18273
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       27
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63707
+  Mean test r:             0.18455
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       28
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63063
+  Mean test r:             0.19103
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       29
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63000
+  Mean test r:             0.20376
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       30
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64965
+  Mean test r:             0.20863
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       31
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64946
+  Mean test r:             0.21340
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       32
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65317
+  Mean test r:             0.21479
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       33
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66265
+  Mean test r:             0.21743
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       34
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67201
+  Mean test r:             0.21439
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       35
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66235
+  Mean test r:             0.21208
+======================================================================
+Participant: M02
+Model:       llm
+Layer:       36
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63828
+  Mean test r:             0.22238
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       01
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54016
+  Mean test r:             0.15815
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       02
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58925
+  Mean test r:             0.18996
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       03
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60900
+  Mean test r:             0.20434
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       04
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61463
+  Mean test r:             0.22768
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       05
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59962
+  Mean test r:             0.21805
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       06
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57090
+  Mean test r:             0.21698
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       07
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56755
+  Mean test r:             0.21953
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       08
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55636
+  Mean test r:             0.21575
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       09
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51101
+  Mean test r:             0.19552
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       10
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50600
+  Mean test r:             0.18564
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       11
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51343
+  Mean test r:             0.18551
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       12
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51399
+  Mean test r:             0.18654
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       13
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51369
+  Mean test r:             0.18615
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       14
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50984
+  Mean test r:             0.18257
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       15
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51317
+  Mean test r:             0.18705
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       16
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50290
+  Mean test r:             0.17695
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       17
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48591
+  Mean test r:             0.16221
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       18
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46405
+  Mean test r:             0.14351
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       19
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46872
+  Mean test r:             0.14354
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       20
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46202
+  Mean test r:             0.13324
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       21
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46757
+  Mean test r:             0.13822
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       22
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47099
+  Mean test r:             0.14052
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       23
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47916
+  Mean test r:             0.14625
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       24
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49339
+  Mean test r:             0.17436
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       25
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55230
+  Mean test r:             0.21682
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       26
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55704
+  Mean test r:             0.21381
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       27
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59132
+  Mean test r:             0.21593
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       28
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59869
+  Mean test r:             0.21722
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       29
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60911
+  Mean test r:             0.22502
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       30
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64874
+  Mean test r:             0.23015
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       31
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67098
+  Mean test r:             0.23588
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       32
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68640
+  Mean test r:             0.23002
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       33
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.70698
+  Mean test r:             0.22584
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       34
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.73634
+  Mean test r:             0.22036
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       35
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.73779
+  Mean test r:             0.21191
+======================================================================
+Participant: M02
+Model:       embedder
+Layer:       36
+======================================================================
+  Brain responses:  (168, 4930)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.73681
+  Mean test r:             0.22639
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.44594
+  Mean test r:             0.09693
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54036
+  Mean test r:             0.10744
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54313
+  Mean test r:             0.11290
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55573
+  Mean test r:             0.13719
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54620
+  Mean test r:             0.14064
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56222
+  Mean test r:             0.14872
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62506
+  Mean test r:             0.13654
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64542
+  Mean test r:             0.11890
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65499
+  Mean test r:             0.12212
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63757
+  Mean test r:             0.12253
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62481
+  Mean test r:             0.12849
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63009
+  Mean test r:             0.12943
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65304
+  Mean test r:             0.13225
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64484
+  Mean test r:             0.13163
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65124
+  Mean test r:             0.12650
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66222
+  Mean test r:             0.13169
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66818
+  Mean test r:             0.12775
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65303
+  Mean test r:             0.12181
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65656
+  Mean test r:             0.11771
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65689
+  Mean test r:             0.11094
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64506
+  Mean test r:             0.10871
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64068
+  Mean test r:             0.10109
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61224
+  Mean test r:             0.10833
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60749
+  Mean test r:             0.11342
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60542
+  Mean test r:             0.12238
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59285
+  Mean test r:             0.12746
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59476
+  Mean test r:             0.12773
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58867
+  Mean test r:             0.13972
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59207
+  Mean test r:             0.14699
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61429
+  Mean test r:             0.14497
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62102
+  Mean test r:             0.15223
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62732
+  Mean test r:             0.14926
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63598
+  Mean test r:             0.14861
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64724
+  Mean test r:             0.15064
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63581
+  Mean test r:             0.14998
+======================================================================
+Participant: M04
+Model:       llm
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60163
+  Mean test r:             0.14884
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50556
+  Mean test r:             0.10770
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55334
+  Mean test r:             0.11869
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57060
+  Mean test r:             0.13752
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56661
+  Mean test r:             0.16889
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54044
+  Mean test r:             0.16921
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51190
+  Mean test r:             0.17861
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50901
+  Mean test r:             0.18469
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49896
+  Mean test r:             0.18665
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45323
+  Mean test r:             0.17733
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45902
+  Mean test r:             0.17102
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48318
+  Mean test r:             0.16920
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48384
+  Mean test r:             0.16874
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49021
+  Mean test r:             0.17185
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49119
+  Mean test r:             0.17059
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49480
+  Mean test r:             0.16996
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49425
+  Mean test r:             0.16703
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47919
+  Mean test r:             0.15408
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46848
+  Mean test r:             0.14433
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47945
+  Mean test r:             0.15084
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47005
+  Mean test r:             0.13953
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47088
+  Mean test r:             0.14530
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47243
+  Mean test r:             0.14305
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48070
+  Mean test r:             0.14638
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48227
+  Mean test r:             0.15709
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51714
+  Mean test r:             0.16656
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.52330
+  Mean test r:             0.17345
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57157
+  Mean test r:             0.17729
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58087
+  Mean test r:             0.17620
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58936
+  Mean test r:             0.17672
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63386
+  Mean test r:             0.16638
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65506
+  Mean test r:             0.16982
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67366
+  Mean test r:             0.16772
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.69211
+  Mean test r:             0.16222
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.72207
+  Mean test r:             0.15060
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.72857
+  Mean test r:             0.15067
+======================================================================
+Participant: M04
+Model:       embedder
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5906)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.73619
+  Mean test r:             0.15243
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.43131
+  Mean test r:             0.10297
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54654
+  Mean test r:             0.12600
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55848
+  Mean test r:             0.12936
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56499
+  Mean test r:             0.13237
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55684
+  Mean test r:             0.14407
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56573
+  Mean test r:             0.13519
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63921
+  Mean test r:             0.12956
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66084
+  Mean test r:             0.12734
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67268
+  Mean test r:             0.13989
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65858
+  Mean test r:             0.13840
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64574
+  Mean test r:             0.14708
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65117
+  Mean test r:             0.14145
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66776
+  Mean test r:             0.14321
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65597
+  Mean test r:             0.13456
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67170
+  Mean test r:             0.14579
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67884
+  Mean test r:             0.14392
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68633
+  Mean test r:             0.15149
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67296
+  Mean test r:             0.15765
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67156
+  Mean test r:             0.14607
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67324
+  Mean test r:             0.14734
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66832
+  Mean test r:             0.14439
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66720
+  Mean test r:             0.14497
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63865
+  Mean test r:             0.15208
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63498
+  Mean test r:             0.15044
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63160
+  Mean test r:             0.15033
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61922
+  Mean test r:             0.14610
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61775
+  Mean test r:             0.14382
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61332
+  Mean test r:             0.14907
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61303
+  Mean test r:             0.15231
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63858
+  Mean test r:             0.15841
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64066
+  Mean test r:             0.16746
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64257
+  Mean test r:             0.16209
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64745
+  Mean test r:             0.16296
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65910
+  Mean test r:             0.16383
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64778
+  Mean test r:             0.16054
+======================================================================
+Participant: M07
+Model:       llm
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62317
+  Mean test r:             0.16088
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49125
+  Mean test r:             0.09036
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.55181
+  Mean test r:             0.11806
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58708
+  Mean test r:             0.14241
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59693
+  Mean test r:             0.16168
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57296
+  Mean test r:             0.16863
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.53820
+  Mean test r:             0.16837
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54080
+  Mean test r:             0.18774
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.52725
+  Mean test r:             0.18779
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48719
+  Mean test r:             0.18978
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49743
+  Mean test r:             0.19739
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51080
+  Mean test r:             0.18952
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50948
+  Mean test r:             0.18804
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51212
+  Mean test r:             0.18740
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50786
+  Mean test r:             0.17845
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51075
+  Mean test r:             0.17595
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50816
+  Mean test r:             0.17271
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49178
+  Mean test r:             0.16404
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47528
+  Mean test r:             0.15571
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47489
+  Mean test r:             0.14823
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47261
+  Mean test r:             0.14338
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47729
+  Mean test r:             0.14900
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48012
+  Mean test r:             0.14958
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48626
+  Mean test r:             0.15610
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49049
+  Mean test r:             0.16042
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.53910
+  Mean test r:             0.17588
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54451
+  Mean test r:             0.18173
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58252
+  Mean test r:             0.18136
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59262
+  Mean test r:             0.18485
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59822
+  Mean test r:             0.17979
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64224
+  Mean test r:             0.18098
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66371
+  Mean test r:             0.18312
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.67675
+  Mean test r:             0.17932
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.69473
+  Mean test r:             0.17595
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.72540
+  Mean test r:             0.17185
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.72921
+  Mean test r:             0.16559
+======================================================================
+Participant: M07
+Model:       embedder
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5629)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.73272
+  Mean test r:             0.17666
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.42668
+  Mean test r:             0.11248
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51864
+  Mean test r:             0.13440
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51068
+  Mean test r:             0.13663
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51822
+  Mean test r:             0.14904
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49578
+  Mean test r:             0.13994
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51113
+  Mean test r:             0.13713
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58209
+  Mean test r:             0.11522
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61329
+  Mean test r:             0.11994
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62261
+  Mean test r:             0.13641
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60162
+  Mean test r:             0.14721
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59353
+  Mean test r:             0.15256
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60020
+  Mean test r:             0.15714
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61435
+  Mean test r:             0.15540
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60537
+  Mean test r:             0.15654
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61684
+  Mean test r:             0.15400
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62225
+  Mean test r:             0.14700
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62966
+  Mean test r:             0.15106
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61461
+  Mean test r:             0.15583
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61930
+  Mean test r:             0.15951
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62611
+  Mean test r:             0.16002
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61569
+  Mean test r:             0.15824
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61335
+  Mean test r:             0.15591
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58390
+  Mean test r:             0.16401
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58009
+  Mean test r:             0.16856
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58209
+  Mean test r:             0.17646
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56921
+  Mean test r:             0.17251
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57252
+  Mean test r:             0.17619
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56761
+  Mean test r:             0.17464
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56673
+  Mean test r:             0.17768
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58912
+  Mean test r:             0.18227
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59246
+  Mean test r:             0.19913
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59893
+  Mean test r:             0.19395
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60599
+  Mean test r:             0.19418
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61383
+  Mean test r:             0.18803
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60708
+  Mean test r:             0.18306
+======================================================================
+Participant: M15
+Model:       llm
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59059
+  Mean test r:             0.19227
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50519
+  Mean test r:             0.15325
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54503
+  Mean test r:             0.17277
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54859
+  Mean test r:             0.17222
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54437
+  Mean test r:             0.18596
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.52125
+  Mean test r:             0.17696
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49432
+  Mean test r:             0.18170
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49926
+  Mean test r:             0.20000
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48914
+  Mean test r:             0.19775
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.43936
+  Mean test r:             0.18368
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.44496
+  Mean test r:             0.18361
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45903
+  Mean test r:             0.18146
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45400
+  Mean test r:             0.17463
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45741
+  Mean test r:             0.17533
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45831
+  Mean test r:             0.17617
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46340
+  Mean test r:             0.17900
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46742
+  Mean test r:             0.17837
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45566
+  Mean test r:             0.17309
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.44351
+  Mean test r:             0.16439
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.44718
+  Mean test r:             0.16486
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.44210
+  Mean test r:             0.15588
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.44134
+  Mean test r:             0.16486
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.44878
+  Mean test r:             0.16913
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45376
+  Mean test r:             0.16826
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45550
+  Mean test r:             0.17283
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50092
+  Mean test r:             0.18781
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49820
+  Mean test r:             0.18362
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.53420
+  Mean test r:             0.18386
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54288
+  Mean test r:             0.18443
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54858
+  Mean test r:             0.18147
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59806
+  Mean test r:             0.17814
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61913
+  Mean test r:             0.18986
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63307
+  Mean test r:             0.18857
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.65373
+  Mean test r:             0.18361
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68222
+  Mean test r:             0.17013
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.69149
+  Mean test r:             0.16006
+======================================================================
+Participant: M15
+Model:       embedder
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5315)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.69350
+  Mean test r:             0.18133
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.40965
+  Mean test r:             0.18390
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50491
+  Mean test r:             0.20511
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51383
+  Mean test r:             0.20310
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.53950
+  Mean test r:             0.23087
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51799
+  Mean test r:             0.22365
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.53400
+  Mean test r:             0.22118
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59668
+  Mean test r:             0.20291
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62146
+  Mean test r:             0.19479
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63153
+  Mean test r:             0.23429
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60772
+  Mean test r:             0.22619
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59573
+  Mean test r:             0.22079
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60210
+  Mean test r:             0.21070
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61828
+  Mean test r:             0.21650
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61249
+  Mean test r:             0.21803
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61513
+  Mean test r:             0.20541
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62408
+  Mean test r:             0.20593
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63564
+  Mean test r:             0.19825
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61541
+  Mean test r:             0.19930
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62027
+  Mean test r:             0.20895
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62429
+  Mean test r:             0.21713
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61749
+  Mean test r:             0.21534
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61465
+  Mean test r:             0.21998
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59091
+  Mean test r:             0.23387
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58969
+  Mean test r:             0.23701
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.59024
+  Mean test r:             0.24302
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57850
+  Mean test r:             0.23766
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58166
+  Mean test r:             0.23900
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57878
+  Mean test r:             0.24714
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58162
+  Mean test r:             0.26155
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.60632
+  Mean test r:             0.27323
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61173
+  Mean test r:             0.28350
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61861
+  Mean test r:             0.27638
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62617
+  Mean test r:             0.27091
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63783
+  Mean test r:             0.26473
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.63472
+  Mean test r:             0.26782
+======================================================================
+Participant: P01
+Model:       llm
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.61651
+  Mean test r:             0.28225
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       01
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.52965
+  Mean test r:             0.21243
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       02
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56906
+  Mean test r:             0.23786
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       03
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57775
+  Mean test r:             0.24641
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       04
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57995
+  Mean test r:             0.26712
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       05
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.54749
+  Mean test r:             0.25803
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       06
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51907
+  Mean test r:             0.26270
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       07
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.51442
+  Mean test r:             0.27052
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       08
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.50421
+  Mean test r:             0.26226
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       09
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45835
+  Mean test r:             0.24656
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       10
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.45566
+  Mean test r:             0.24379
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       11
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47091
+  Mean test r:             0.24627
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       12
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47279
+  Mean test r:             0.24834
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       13
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47905
+  Mean test r:             0.24934
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       14
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47981
+  Mean test r:             0.24962
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       15
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48286
+  Mean test r:             0.24822
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       16
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48227
+  Mean test r:             0.24844
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       17
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47810
+  Mean test r:             0.26236
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       18
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.46535
+  Mean test r:             0.25383
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       19
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47180
+  Mean test r:             0.25739
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       20
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47220
+  Mean test r:             0.25422
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       21
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47427
+  Mean test r:             0.25995
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       22
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.47976
+  Mean test r:             0.26256
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       23
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.48773
+  Mean test r:             0.26687
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       24
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.49450
+  Mean test r:             0.27530
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       25
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.53411
+  Mean test r:             0.30441
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       26
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.53369
+  Mean test r:             0.30237
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       27
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.56632
+  Mean test r:             0.29929
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       28
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.57812
+  Mean test r:             0.29533
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       29
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.58468
+  Mean test r:             0.29166
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       30
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.62849
+  Mean test r:             0.30817
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       31
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.64947
+  Mean test r:             0.32238
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       32
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.66312
+  Mean test r:             0.32135
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       33
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.68298
+  Mean test r:             0.31746
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       34
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.71215
+  Mean test r:             0.29910
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       35
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.72025
+  Mean test r:             0.29979
+======================================================================
+Participant: P01
+Model:       embedder
+Layer:       36
+======================================================================
+  Brain responses:  (168, 5265)
+  Model embeddings: (168, 2560)
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean train r diagnostic: 0.72034
+  Mean test r:             0.33233
+
+Done.
+Summary saved to: /home/scur0416/brainPredicitivitySentenceEmbeddings/results/vem/summary_latest.json

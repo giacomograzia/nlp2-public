@@ -1,0 +1,250 @@
+Backing up scratch data...
+From: /scratch-shared/scur0416
+To:   /home/scur0416/brainPredicitivitySentenceEmbeddings/results
+sending incremental file list
+brainPreprocessed/
+brainPreprocessed/M02.npz
+         32.77K   0%    0.00kB/s    0:00:00            7.10M 100%  421.51MB/s    0:00:00 (xfr#1, to-chk=80/83)
+brainPreprocessed/M04.npz
+         32.77K   0%  551.72kB/s    0:00:15            8.42M 100%  102.90MB/s    0:00:00 (xfr#2, to-chk=79/83)
+brainPreprocessed/M07.npz
+         32.77K   0%  222.22kB/s    0:00:36          950.27K  11%  772.05kB/s    0:00:09            8.04M 100%    6.29MB/s    0:00:01 (xfr#3, to-chk=78/83)
+brainPreprocessed/M15.npz
+         32.77K   0%    0.00kB/s    0:00:00            7.62M 100%  402.09MB/s    0:00:00 (xfr#4, to-chk=77/83)
+brainPreprocessed/P01.npz
+         32.77K   0%  347.83kB/s    0:00:21            7.55M 100%   65.50MB/s    0:00:00 (xfr#5, to-chk=76/83)
+embeddings/
+embeddings/qwen3_4b_embedder_embeddings/
+embeddings/qwen3_4b_embedder_embeddings/layer_00.npy
+         32.77K   1%  237.04kB/s    0:00:07            1.72M 100%   11.80MB/s    0:00:00 (xfr#6, to-chk=73/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_01.npy
+         32.77K   1%  206.45kB/s    0:00:08            1.72M 100%   10.32MB/s    0:00:00 (xfr#7, to-chk=72/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_02.npy
+         32.77K   1%  160.00kB/s    0:00:10            1.72M 100%    8.04MB/s    0:00:00 (xfr#8, to-chk=71/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_03.npy
+         32.77K   1%  133.33kB/s    0:00:12            1.72M 100%    6.72MB/s    0:00:00 (xfr#9, to-chk=70/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_04.npy
+         32.77K   1%  121.67kB/s    0:00:13            1.72M 100%    6.15MB/s    0:00:00 (xfr#10, to-chk=69/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_05.npy
+         32.77K   1%  107.02kB/s    0:00:15            1.72M 100%    5.42MB/s    0:00:00 (xfr#11, to-chk=68/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_06.npy
+         32.77K   1%   93.02kB/s    0:00:18            1.72M 100%    4.71MB/s    0:00:00 (xfr#12, to-chk=67/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_07.npy
+         32.77K   1%   85.11kB/s    0:00:19            1.72M 100%    4.32MB/s    0:00:00 (xfr#13, to-chk=66/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_08.npy
+         32.77K   1%   66.53kB/s    0:00:25            1.72M 100%    3.38MB/s    0:00:00 (xfr#14, to-chk=65/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_09.npy
+         32.77K   1%   54.33kB/s    0:00:31            1.72M 100%    2.77MB/s    0:00:00 (xfr#15, to-chk=64/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_10.npy
+         32.77K   1%   47.41kB/s    0:00:35            1.72M 100%    2.42MB/s    0:00:00 (xfr#16, to-chk=63/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_11.npy
+         32.77K   1%   41.67kB/s    0:00:40            1.72M 100%    2.13MB/s    0:00:00 (xfr#17, to-chk=62/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_12.npy
+         32.77K   1%   39.90kB/s    0:00:42            1.72M 100%    2.04MB/s    0:00:00 (xfr#18, to-chk=61/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_13.npy
+         32.77K   1%   38.93kB/s    0:00:43            1.72M 100%    1.99MB/s    0:00:00 (xfr#19, to-chk=60/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_14.npy
+         32.77K   1%   36.36kB/s    0:00:46            1.72M 100%    1.86MB/s    0:00:00 (xfr#20, to-chk=59/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_15.npy
+         32.77K   1%   34.56kB/s    0:00:48            1.72M 100%    1.76MB/s    0:00:00 (xfr#21, to-chk=58/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_16.npy
+         32.77K   1%   33.20kB/s    0:00:50            1.72M 100%    1.69MB/s    0:00:00 (xfr#22, to-chk=57/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_17.npy
+         32.77K   1%   29.80kB/s    0:00:56           65.54K   3%   59.53kB/s    0:00:27            1.72M 100%    1.52MB/s    0:00:01 (xfr#23, to-chk=56/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_18.npy
+         32.77K   1%    1.56MB/s    0:00:01            1.72M 100%   68.36MB/s    0:00:00 (xfr#24, to-chk=55/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_19.npy
+         32.77K   1%  323.23kB/s    0:00:05            1.72M 100%   15.93MB/s    0:00:00 (xfr#25, to-chk=54/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_20.npy
+         32.77K   1%  240.60kB/s    0:00:07            1.72M 100%   12.06MB/s    0:00:00 (xfr#26, to-chk=53/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_21.npy
+         32.77K   1%  187.13kB/s    0:00:09            1.72M 100%    9.38MB/s    0:00:00 (xfr#27, to-chk=52/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_22.npy
+         32.77K   1%  164.95kB/s    0:00:10            1.72M 100%    8.29MB/s    0:00:00 (xfr#28, to-chk=51/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_23.npy
+         32.77K   1%  122.14kB/s    0:00:13            1.72M 100%    6.17MB/s    0:00:00 (xfr#29, to-chk=50/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_24.npy
+         32.77K   1%  102.89kB/s    0:00:16            1.72M 100%    5.21MB/s    0:00:00 (xfr#30, to-chk=49/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_25.npy
+         32.77K   1%   93.57kB/s    0:00:18            1.72M 100%    4.74MB/s    0:00:00 (xfr#31, to-chk=48/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_26.npy
+         32.77K   1%   83.55kB/s    0:00:20            1.72M 100%    4.25MB/s    0:00:00 (xfr#32, to-chk=47/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_27.npy
+         32.77K   1%   76.74kB/s    0:00:21            1.72M 100%    3.90MB/s    0:00:00 (xfr#33, to-chk=46/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_28.npy
+         32.77K   1%   64.00kB/s    0:00:26            1.72M 100%    3.26MB/s    0:00:00 (xfr#34, to-chk=45/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_29.npy
+         32.77K   1%   55.65kB/s    0:00:30            1.72M 100%    2.83MB/s    0:00:00 (xfr#35, to-chk=44/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_30.npy
+         32.77K   1%   52.89kB/s    0:00:31          983.04K  57%  511.45kB/s    0:00:01            1.72M 100%  894.16kB/s    0:00:01 (xfr#36, to-chk=43/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_31.npy
+         32.77K   1%  155.34kB/s    0:00:10            1.72M 100%    7.81MB/s    0:00:00 (xfr#37, to-chk=42/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_32.npy
+         32.77K   1%  128.51kB/s    0:00:13            1.72M 100%    6.49MB/s    0:00:00 (xfr#38, to-chk=41/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_33.npy
+         32.77K   1%  115.94kB/s    0:00:14            1.72M 100%    5.86MB/s    0:00:00 (xfr#39, to-chk=40/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_34.npy
+         32.77K   1%   95.52kB/s    0:00:17            1.72M 100%    4.84MB/s    0:00:00 (xfr#40, to-chk=39/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_35.npy
+         32.77K   1%   89.39kB/s    0:00:18            1.72M 100%    4.53MB/s    0:00:00 (xfr#41, to-chk=38/83)
+embeddings/qwen3_4b_embedder_embeddings/layer_36.npy
+         32.77K   1%   82.05kB/s    0:00:20            1.72M 100%    4.16MB/s    0:00:00 (xfr#42, to-chk=37/83)
+embeddings/qwen3_4b_llm_embeddings/
+embeddings/qwen3_4b_llm_embeddings/layer_00.npy
+         32.77K   1%   72.07kB/s    0:00:23            1.72M 100%    3.66MB/s    0:00:00 (xfr#43, to-chk=36/83)
+embeddings/qwen3_4b_llm_embeddings/layer_01.npy
+         32.77K   1%   63.87kB/s    0:00:26            1.72M 100%    3.25MB/s    0:00:00 (xfr#44, to-chk=35/83)
+embeddings/qwen3_4b_llm_embeddings/layer_02.npy
+         32.77K   1%   58.18kB/s    0:00:29            1.72M 100%    2.96MB/s    0:00:00 (xfr#45, to-chk=34/83)
+embeddings/qwen3_4b_llm_embeddings/layer_03.npy
+         32.77K   1%   54.51kB/s    0:00:30          983.04K  57%  761.90kB/s    0:00:00            1.72M 100%    1.30MB/s    0:00:01 (xfr#46, to-chk=33/83)
+embeddings/qwen3_4b_llm_embeddings/layer_04.npy
+         32.77K   1%    1.95MB/s    0:00:00            1.72M 100%   82.04MB/s    0:00:00 (xfr#47, to-chk=32/83)
+embeddings/qwen3_4b_llm_embeddings/layer_05.npy
+         32.77K   1%  477.61kB/s    0:00:03            1.72M 100%   23.11MB/s    0:00:00 (xfr#48, to-chk=31/83)
+embeddings/qwen3_4b_llm_embeddings/layer_06.npy
+         32.77K   1%  320.00kB/s    0:00:05            1.72M 100%   15.78MB/s    0:00:00 (xfr#49, to-chk=30/83)
+embeddings/qwen3_4b_llm_embeddings/layer_07.npy
+         32.77K   1%  172.97kB/s    0:00:09            1.72M 100%    8.68MB/s    0:00:00 (xfr#50, to-chk=29/83)
+embeddings/qwen3_4b_llm_embeddings/layer_08.npy
+         32.77K   1%  152.38kB/s    0:00:11            1.72M 100%    7.67MB/s    0:00:00 (xfr#51, to-chk=28/83)
+embeddings/qwen3_4b_llm_embeddings/layer_09.npy
+         32.77K   1%  118.96kB/s    0:00:14            1.72M 100%    6.03MB/s    0:00:00 (xfr#52, to-chk=27/83)
+embeddings/qwen3_4b_llm_embeddings/layer_10.npy
+         32.77K   1%  101.59kB/s    0:00:16            1.72M 100%    5.14MB/s    0:00:00 (xfr#53, to-chk=26/83)
+embeddings/qwen3_4b_llm_embeddings/layer_11.npy
+         32.77K   1%   93.29kB/s    0:00:18            1.72M 100%    4.73MB/s    0:00:00 (xfr#54, to-chk=25/83)
+embeddings/qwen3_4b_llm_embeddings/layer_12.npy
+         32.77K   1%   83.99kB/s    0:00:20            1.72M 100%    4.27MB/s    0:00:00 (xfr#55, to-chk=24/83)
+embeddings/qwen3_4b_llm_embeddings/layer_13.npy
+         32.77K   1%   77.11kB/s    0:00:21            1.72M 100%    3.92MB/s    0:00:00 (xfr#56, to-chk=23/83)
+embeddings/qwen3_4b_llm_embeddings/layer_14.npy
+         32.77K   1%   60.15kB/s    0:00:28            1.72M 100%    3.06MB/s    0:00:00 (xfr#57, to-chk=22/83)
+embeddings/qwen3_4b_llm_embeddings/layer_15.npy
+         32.77K   1%   55.85kB/s    0:00:30            1.72M 100%    2.84MB/s    0:00:00 (xfr#58, to-chk=21/83)
+embeddings/qwen3_4b_llm_embeddings/layer_16.npy
+         32.77K   1%   52.03kB/s    0:00:32            1.72M 100%    2.65MB/s    0:00:00 (xfr#59, to-chk=20/83)
+embeddings/qwen3_4b_llm_embeddings/layer_17.npy
+         32.77K   1%   47.98kB/s    0:00:35            1.72M 100%    2.45MB/s    0:00:00 (xfr#60, to-chk=19/83)
+embeddings/qwen3_4b_llm_embeddings/layer_18.npy
+         32.77K   1%   45.71kB/s    0:00:36            1.72M 100%    2.33MB/s    0:00:00 (xfr#61, to-chk=18/83)
+embeddings/qwen3_4b_llm_embeddings/layer_19.npy
+         32.77K   1%   42.55kB/s    0:00:39            1.72M 100%    2.17MB/s    0:00:00 (xfr#62, to-chk=17/83)
+embeddings/qwen3_4b_llm_embeddings/layer_20.npy
+         32.77K   1%   39.95kB/s    0:00:42            1.72M 100%    2.04MB/s    0:00:00 (xfr#63, to-chk=16/83)
+embeddings/qwen3_4b_llm_embeddings/layer_21.npy
+         32.77K   1%   37.30kB/s    0:00:45            1.72M 100%    1.90MB/s    0:00:00 (xfr#64, to-chk=15/83)
+embeddings/qwen3_4b_llm_embeddings/layer_22.npy
+         32.77K   1%   35.75kB/s    0:00:47            1.72M 100%    1.83MB/s    0:00:00 (xfr#65, to-chk=14/83)
+embeddings/qwen3_4b_llm_embeddings/layer_23.npy
+         32.77K   1%   33.93kB/s    0:00:49            1.72M 100%    1.73MB/s    0:00:00 (xfr#66, to-chk=13/83)
+embeddings/qwen3_4b_llm_embeddings/layer_24.npy
+         32.77K   1%   33.06kB/s    0:00:51            1.72M 100%    1.69MB/s    0:00:00 (xfr#67, to-chk=12/83)
+embeddings/qwen3_4b_llm_embeddings/layer_25.npy
+         32.77K   1%   32.13kB/s    0:00:52            1.61M  93%    1.53MB/s    0:00:00            1.72M 100%    1.64MB/s    0:00:01 (xfr#68, to-chk=11/83)
+embeddings/qwen3_4b_llm_embeddings/layer_26.npy
+         32.77K   1%    1.25MB/s    0:00:01            1.72M 100%   56.58MB/s    0:00:00 (xfr#69, to-chk=10/83)
+embeddings/qwen3_4b_llm_embeddings/layer_27.npy
+         32.77K   1%  351.65kB/s    0:00:04            1.72M 100%   17.27MB/s    0:00:00 (xfr#70, to-chk=9/83)
+embeddings/qwen3_4b_llm_embeddings/layer_28.npy
+         32.77K   1%  244.27kB/s    0:00:06            1.72M 100%   12.15MB/s    0:00:00 (xfr#71, to-chk=8/83)
+embeddings/qwen3_4b_llm_embeddings/layer_29.npy
+         32.77K   1%  211.92kB/s    0:00:07            1.72M 100%   10.59MB/s    0:00:00 (xfr#72, to-chk=7/83)
+embeddings/qwen3_4b_llm_embeddings/layer_30.npy
+         32.77K   1%  179.78kB/s    0:00:09            1.72M 100%    9.02MB/s    0:00:00 (xfr#73, to-chk=6/83)
+embeddings/qwen3_4b_llm_embeddings/layer_31.npy
+         32.77K   1%  140.97kB/s    0:00:11            1.72M 100%    7.10MB/s    0:00:00 (xfr#74, to-chk=5/83)
+embeddings/qwen3_4b_llm_embeddings/layer_32.npy
+         32.77K   1%  125.49kB/s    0:00:13            1.72M 100%    6.33MB/s    0:00:00 (xfr#75, to-chk=4/83)
+embeddings/qwen3_4b_llm_embeddings/layer_33.npy
+         32.77K   1%   90.91kB/s    0:00:18            1.72M 100%    4.62MB/s    0:00:00 (xfr#76, to-chk=3/83)
+embeddings/qwen3_4b_llm_embeddings/layer_34.npy
+         32.77K   1%   74.25kB/s    0:00:22            1.72M 100%    3.77MB/s    0:00:00 (xfr#77, to-chk=2/83)
+embeddings/qwen3_4b_llm_embeddings/layer_35.npy
+         32.77K   1%   67.65kB/s    0:00:24            1.72M 100%    3.44MB/s    0:00:00 (xfr#78, to-chk=1/83)
+embeddings/qwen3_4b_llm_embeddings/layer_36.npy
+         32.77K   1%   64.00kB/s    0:00:26            1.72M 100%    3.26MB/s    0:00:00 (xfr#79, to-chk=0/83)
+
+sent 166.10M bytes  received 1.54K bytes  13.29M bytes/sec
+total size is 166.05M  speedup is 1.00
+Backup complete.
+Saved structure:
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/brainPreprocessed/M02.npz
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/brainPreprocessed/M04.npz
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/brainPreprocessed/M07.npz
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/brainPreprocessed/M15.npz
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/brainPreprocessed/P01.npz
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_00.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_01.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_02.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_03.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_04.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_05.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_06.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_07.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_08.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_09.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_10.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_11.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_12.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_13.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_14.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_15.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_16.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_17.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_18.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_19.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_20.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_21.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_22.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_23.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_24.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_25.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_26.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_27.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_28.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_29.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_30.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_31.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_32.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_33.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_34.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_35.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_embedder_embeddings/layer_36.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_00.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_01.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_02.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_03.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_04.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_05.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_06.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_07.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_08.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_09.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_10.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_11.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_12.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_13.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_14.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_15.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_16.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_17.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_18.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_19.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_20.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_21.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_22.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_23.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_24.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_25.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_26.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_27.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_28.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_29.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_30.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_31.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_32.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_33.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_34.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_35.npy
+/home/scur0416/brainPredicitivitySentenceEmbeddings/results/embeddings/qwen3_4b_llm_embeddings/layer_36.npy

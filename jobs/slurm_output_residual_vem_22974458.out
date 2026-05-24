@@ -1,0 +1,783 @@
+======================================================================
+Participant: M02  |  Model: llm  |  Layer: 07
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0687
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.15159
+======================================================================
+Participant: M02  |  Model: llm  |  Layer: 08
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0642
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.15160
+======================================================================
+Participant: M02  |  Model: llm  |  Layer: 10
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0675
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18836
+======================================================================
+Participant: M02  |  Model: llm  |  Layer: 18
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0616
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18087
+======================================================================
+Participant: M02  |  Model: llm  |  Layer: 31
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0730
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.20983
+======================================================================
+Participant: M02  |  Model: llm  |  Layer: 36
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0774
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.22102
+======================================================================
+Participant: M04  |  Model: llm  |  Layer: 07
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0687
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.12949
+======================================================================
+Participant: M04  |  Model: llm  |  Layer: 08
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0642
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.11167
+======================================================================
+Participant: M04  |  Model: llm  |  Layer: 10
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0675
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.11707
+======================================================================
+Participant: M04  |  Model: llm  |  Layer: 18
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0616
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.11615
+======================================================================
+Participant: M04  |  Model: llm  |  Layer: 31
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0730
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.14485
+======================================================================
+Participant: M04  |  Model: llm  |  Layer: 36
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0774
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.14364
+======================================================================
+Participant: M07  |  Model: llm  |  Layer: 07
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0687
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.12384
+======================================================================
+Participant: M07  |  Model: llm  |  Layer: 08
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0642
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.12020
+======================================================================
+Participant: M07  |  Model: llm  |  Layer: 10
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0675
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.13533
+======================================================================
+Participant: M07  |  Model: llm  |  Layer: 18
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0616
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.15418
+======================================================================
+Participant: M07  |  Model: llm  |  Layer: 31
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0730
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.16648
+======================================================================
+Participant: M07  |  Model: llm  |  Layer: 36
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0774
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.16006
+======================================================================
+Participant: M15  |  Model: llm  |  Layer: 07
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0687
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.10873
+======================================================================
+Participant: M15  |  Model: llm  |  Layer: 08
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0642
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.11394
+======================================================================
+Participant: M15  |  Model: llm  |  Layer: 10
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0675
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.14691
+======================================================================
+Participant: M15  |  Model: llm  |  Layer: 18
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0616
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.15514
+======================================================================
+Participant: M15  |  Model: llm  |  Layer: 31
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0730
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19854
+======================================================================
+Participant: M15  |  Model: llm  |  Layer: 36
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0774
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19361
+======================================================================
+Participant: P01  |  Model: llm  |  Layer: 07
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0687
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19576
+======================================================================
+Participant: P01  |  Model: llm  |  Layer: 08
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0642
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18516
+======================================================================
+Participant: P01  |  Model: llm  |  Layer: 10
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0675
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.22620
+======================================================================
+Participant: P01  |  Model: llm  |  Layer: 18
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0616
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19300
+======================================================================
+Participant: P01  |  Model: llm  |  Layer: 31
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0730
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.28397
+======================================================================
+Participant: P01  |  Model: llm  |  Layer: 36
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0774
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.28502
+======================================================================
+Participant: M02  |  Model: embedder  |  Layer: 07
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0969
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.21854
+======================================================================
+Participant: M02  |  Model: embedder  |  Layer: 08
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0988
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.21481
+======================================================================
+Participant: M02  |  Model: embedder  |  Layer: 10
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.1051
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18188
+======================================================================
+Participant: M02  |  Model: embedder  |  Layer: 18
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0934
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.13916
+======================================================================
+Participant: M02  |  Model: embedder  |  Layer: 31
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0829
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.23358
+======================================================================
+Participant: M02  |  Model: embedder  |  Layer: 36
+======================================================================
+  Brain:   (168, 4930)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0760
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.22279
+======================================================================
+Participant: M04  |  Model: embedder  |  Layer: 07
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0969
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18012
+======================================================================
+Participant: M04  |  Model: embedder  |  Layer: 08
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0988
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18370
+======================================================================
+Participant: M04  |  Model: embedder  |  Layer: 10
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.1051
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.16800
+======================================================================
+Participant: M04  |  Model: embedder  |  Layer: 18
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0934
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.14001
+======================================================================
+Participant: M04  |  Model: embedder  |  Layer: 31
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0829
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.16715
+======================================================================
+Participant: M04  |  Model: embedder  |  Layer: 36
+======================================================================
+  Brain:   (168, 5906)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0760
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.14705
+======================================================================
+Participant: M07  |  Model: embedder  |  Layer: 07
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0969
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18890
+======================================================================
+Participant: M07  |  Model: embedder  |  Layer: 08
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0988
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18959
+======================================================================
+Participant: M07  |  Model: embedder  |  Layer: 10
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.1051
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19911
+======================================================================
+Participant: M07  |  Model: embedder  |  Layer: 18
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0934
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.15477
+======================================================================
+Participant: M07  |  Model: embedder  |  Layer: 31
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0829
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18191
+======================================================================
+Participant: M07  |  Model: embedder  |  Layer: 36
+======================================================================
+  Brain:   (168, 5629)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0760
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.17543
+======================================================================
+Participant: M15  |  Model: embedder  |  Layer: 07
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0969
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19828
+======================================================================
+Participant: M15  |  Model: embedder  |  Layer: 08
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0988
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19714
+======================================================================
+Participant: M15  |  Model: embedder  |  Layer: 10
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.1051
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.17988
+======================================================================
+Participant: M15  |  Model: embedder  |  Layer: 18
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0934
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.16157
+======================================================================
+Participant: M15  |  Model: embedder  |  Layer: 31
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0829
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.19097
+======================================================================
+Participant: M15  |  Model: embedder  |  Layer: 36
+======================================================================
+  Brain:   (168, 5315)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0760
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.18051
+======================================================================
+Participant: P01  |  Model: embedder  |  Layer: 07
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0969
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.27042
+======================================================================
+Participant: P01  |  Model: embedder  |  Layer: 08
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0988
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.26426
+======================================================================
+Participant: P01  |  Model: embedder  |  Layer: 10
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.1051
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.24263
+======================================================================
+Participant: P01  |  Model: embedder  |  Layer: 18
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0934
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.25574
+======================================================================
+Participant: P01  |  Model: embedder  |  Layer: 31
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0829
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.32662
+======================================================================
+Participant: P01  |  Model: embedder  |  Layer: 36
+======================================================================
+  Brain:   (168, 5265)
+  x_lex:   (168, 2560)
+  x_ctx:   (168, 2560)
+  [linear dependence check] mean R² (x_lex -> x_ctx) = 0.0760
+    Fold 1/5
+    Fold 2/5
+    Fold 3/5
+    Fold 4/5
+    Fold 5/5
+  Mean test r (residual): 0.33442
+
+Done.
+Summary saved to: /home/scur0417/brainPredicitivitySentenceEmbeddings/results/vem_residual/summary_residual.json

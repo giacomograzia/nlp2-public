@@ -1,0 +1,12 @@
+{
+  "participant": "P01",
+  "model": "embedder",
+  "peak_layer": 36,
+  "n_perm": 1000,
+  "q": 0.05,
+  "seed": 12345,
+  "n_voxels": 5265,
+  "mean_real_r": 0.33232975006103516,
+  "n_significant": 4679,
+  "proportion_significant": 0.888698955365622
+}

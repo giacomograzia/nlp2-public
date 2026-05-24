@@ -1,0 +1,12 @@
+{
+  "participant": "P01",
+  "model": "llm",
+  "peak_layer": 31,
+  "n_perm": 1000,
+  "q": 0.05,
+  "seed": 12345,
+  "n_voxels": 5265,
+  "mean_real_r": 0.28349632024765015,
+  "n_significant": 4298,
+  "proportion_significant": 0.8163342830009497
+}

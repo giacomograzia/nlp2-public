@@ -1,0 +1,12 @@
+{
+  "participant": "M07",
+  "model": "llm",
+  "peak_layer": 31,
+  "n_perm": 1000,
+  "q": 0.05,
+  "seed": 12345,
+  "n_voxels": 5629,
+  "mean_real_r": 0.16746103763580322,
+  "n_significant": 3069,
+  "proportion_significant": 0.5452122934801918
+}

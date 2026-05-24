@@ -1,0 +1,12 @@
+{
+  "participant": "M04",
+  "model": "llm",
+  "peak_layer": 31,
+  "n_perm": 1000,
+  "q": 0.05,
+  "seed": 12345,
+  "n_voxels": 5906,
+  "mean_real_r": 0.15223175287246704,
+  "n_significant": 3019,
+  "proportion_significant": 0.5111750761937013
+}

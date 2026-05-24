@@ -1,0 +1,12 @@
+{
+  "participant": "M02",
+  "model": "embedder",
+  "peak_layer": 31,
+  "n_perm": 1000,
+  "q": 0.05,
+  "seed": 12345,
+  "n_voxels": 4930,
+  "mean_real_r": 0.2358754426240921,
+  "n_significant": 3458,
+  "proportion_significant": 0.701419878296146
+}
